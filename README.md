@@ -1,6 +1,12 @@
 # unfuck-youtube-desktop
 Various hacks from me trying to unfuck youtube's UI
 
+## Archiving
+
+It looks to me like Google (rightfully) gave up on the A/B experiment that started this project and as such I am archiving it. If Google fucks up again I will be totally pissed enough to start this back up again
+
+## Historical
+
 A lot of stuff very much so WIP please help and make better if you can!
 
 Structure:
